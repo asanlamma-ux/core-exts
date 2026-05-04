@@ -1,8 +1,10 @@
-# core-exts
+# Miyo core-exts
+
+Miyo-maintained fork of `core-exts`.
 
 This library only provides the core components for implementing / load external plugins to access specific content. It can be used in JVM and Android applications.
 
-[![](https://jitpack.io/v/UsagiApp/core-exts.svg)](https://jitpack.io/#UsagiApp/core-exts) ![License](https://img.shields.io/github/license/UsagiApp/core-exts)
+[![](https://jitpack.io/v/asanlamma-ux/core-exts.svg)](https://jitpack.io/#asanlamma-ux/core-exts) ![License](https://img.shields.io/github/license/asanlamma-ux/core-exts)
 
 ## Usage
 
@@ -21,11 +23,11 @@ This library only provides the core components for implementing / load external 
 
     ```groovy
     dependencies {
-       implementation("com.github.UsagiApp:core-exts:$version")
+       implementation("com.github.asanlamma-ux:core-exts:$version")
     }
     ```
 
-    Versions are available on [JitPack](https://jitpack.io/#UsagiApp/core-exts)
+    Versions are available on [JitPack](https://jitpack.io/#asanlamma-ux/core-exts)
 
     When used in Android
     projects, [core library desugaring](https://developer.android.com/studio/write/java8-support#library-desugaring) with

@@ -4,8 +4,8 @@ plugins {
     `maven-publish`
 }
 
-group = "org.draken"
-version = "1.0.3"
+group = "org.koharu.miyo"
+version = "1.0.3-miyo.1"
 
 kotlin {
     jvmToolchain(11)
